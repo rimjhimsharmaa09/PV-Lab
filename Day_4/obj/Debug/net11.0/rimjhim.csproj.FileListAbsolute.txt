@@ -1,0 +1,17 @@
+D:\rimjhim\bin\Debug\net11.0\rimjhim.exe
+D:\rimjhim\bin\Debug\net11.0\rimjhim.deps.json
+D:\rimjhim\bin\Debug\net11.0\rimjhim.runtimeconfig.json
+D:\rimjhim\bin\Debug\net11.0\rimjhim.runtimeconfig.dev.json
+D:\rimjhim\bin\Debug\net11.0\rimjhim.dll
+D:\rimjhim\bin\Debug\net11.0\rimjhim.pdb
+D:\rimjhim\obj\Debug\net11.0\rimjhim.GeneratedMSBuildEditorConfig.editorconfig
+D:\rimjhim\obj\Debug\net11.0\rimjhim.AssemblyInfoInputs.cache
+D:\rimjhim\obj\Debug\net11.0\rimjhim.AssemblyInfo.cs
+D:\rimjhim\obj\Debug\net11.0\rimjhim.csproj.CoreCompileInputs.cache
+D:\rimjhim\obj\Debug\net11.0\rimjhim.sourcelink.json
+D:\rimjhim\obj\Debug\net11.0\rimjhim.dll
+D:\rimjhim\obj\Debug\net11.0\refint\rimjhim.dll
+D:\rimjhim\obj\Debug\net11.0\rimjhim.pdb
+D:\rimjhim\obj\Debug\net11.0\rimjhim.genruntimeconfig.cache
+D:\rimjhim\obj\Debug\net11.0\ref\rimjhim.dll
+D:\rimjhim\obj\Debug\net11.0\rimjhim.csproj.Up2Date
