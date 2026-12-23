@@ -1,0 +1,17 @@
+D:\PV_Lab\Day_6\bin\Debug\net11.0\Day_6.exe
+D:\PV_Lab\Day_6\bin\Debug\net11.0\Day_6.deps.json
+D:\PV_Lab\Day_6\bin\Debug\net11.0\Day_6.runtimeconfig.json
+D:\PV_Lab\Day_6\bin\Debug\net11.0\Day_6.runtimeconfig.dev.json
+D:\PV_Lab\Day_6\bin\Debug\net11.0\Day_6.dll
+D:\PV_Lab\Day_6\bin\Debug\net11.0\Day_6.pdb
+D:\PV_Lab\Day_6\obj\Debug\net11.0\Day_6.GeneratedMSBuildEditorConfig.editorconfig
+D:\PV_Lab\Day_6\obj\Debug\net11.0\Day_6.AssemblyInfoInputs.cache
+D:\PV_Lab\Day_6\obj\Debug\net11.0\Day_6.AssemblyInfo.cs
+D:\PV_Lab\Day_6\obj\Debug\net11.0\Day_6.csproj.CoreCompileInputs.cache
+D:\PV_Lab\Day_6\obj\Debug\net11.0\Day_6.sourcelink.json
+D:\PV_Lab\Day_6\obj\Debug\net11.0\Day_6.dll
+D:\PV_Lab\Day_6\obj\Debug\net11.0\refint\Day_6.dll
+D:\PV_Lab\Day_6\obj\Debug\net11.0\Day_6.pdb
+D:\PV_Lab\Day_6\obj\Debug\net11.0\Day_6.genruntimeconfig.cache
+D:\PV_Lab\Day_6\obj\Debug\net11.0\ref\Day_6.dll
+D:\PV_Lab\Day_6\obj\Debug\net11.0\Day_6.csproj.Up2Date
